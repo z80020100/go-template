@@ -16,7 +16,6 @@ go.work
 coverage.out
 
 # Runtime logs
-logs/
 *.log
 
 # IDE and editor files
